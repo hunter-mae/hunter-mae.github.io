@@ -1,0 +1,23 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Maegan Hunter"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: hobbies.qmd
+        text: Hobbies
+
+format:
+  html:
+    theme:
+      - vapor
+      - brand
+    css: styles.css
+    toc: true
+
+editor: visual
+

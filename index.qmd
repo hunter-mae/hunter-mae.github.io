@@ -1,0 +1,28 @@
+---
+title: "Maegan Hunter"
+image: "profile.jpg"
+about:
+  template: trestles
+  links: 
+    - icon: envelope
+      text: Email Me
+      href: mailto:maegan.hunter@outlook.com
+    - icon: github
+      text: GitHub
+      href: https://github.com
+---
+
+## Skills
+- Data Analysis
+- SQL
+- Python
+
+## Education
+- Bachelor's in Data Science (Projected Graduation: May 2027)
+- Microsoft Business Analyst Professional Certificate
+- Digital Marketing & E-Commerce Professional Certificate
+
+---
+
+```{}
+```
